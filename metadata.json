@@ -1,0 +1,6 @@
+{
+  "name": "LuminaCut",
+  "description": "Android 15 Dark Pro Studio photo editor featuring Crop, Photo Collage, Add Text, Add Photo overlays, and offline ML Kit Background Remove & Change.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
